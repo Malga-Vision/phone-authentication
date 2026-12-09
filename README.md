@@ -52,10 +52,10 @@ configuration uses the 32-dimensional representation selected in Section V-B and
 reported in Table II. No code, arXiv, poster, or video links are shown because none were
 provided. Add them when available.
 
-Conference naming and dates follow the [official AVSS 2026 website](https://www.avss2026.org/).
-AVSS 2026 is inferred from the supplied paper's conference directory; the PDF itself
-contains no proceedings header. The citation omits unverified DOI, proceedings page
-numbers, and publisher fields.
+Conference dates follow the [official AVSS 2026 website](https://www.avss2026.org/).
+The citation uses the author-supplied BibTeX entry `11814843`, including the proceedings
+title, pages 1-6, and [DOI 10.1109/AVSS69871.2026.11814843](https://doi.org/10.1109/AVSS69871.2026.11814843).
+The DOI and page range are also included in the page's scholarly metadata.
 
 ## Hosting
 
